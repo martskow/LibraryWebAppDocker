@@ -1,0 +1,17 @@
+# Environment variables and secrets
+.env
+
+# Java / Maven
+**/target/
+
+# Node / React
+**/node_modules/
+**/build/
+
+# IDE
+.idea/
+.vscode/
+
+# Operating system
+.DS_Store
+Thumbs.db
