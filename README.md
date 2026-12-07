@@ -137,3 +137,55 @@ docker compose down -v
 - The backend connects to MySQL using the Docker Compose service name `mysql`.
 - The database schema is managed by Hibernate using `spring.jpa.hibernate.ddl-auto=update`.
 - Configuration and credentials are supplied through environment variables.
+
+
+
+## Application Usage
+
+The application supports two types of users: **Librarian** and **Reader**. Each role has different permissions and functionalities.
+
+### 1. Librarian
+
+Log in using the demo librarian account:
+
+- **Username:** `librarian1`
+- **Password:** `librarian1`
+
+The librarian is responsible for managing the library and its readers.
+
+Main functionalities:
+- Create and manage reader accounts.
+- Add, edit, and manage books in the library collection.
+- Process book borrowing operations.
+- Monitor book availability.
+- Manage the library's book collection.
+
+### 2. Reader (Regular User)
+
+Readers can log in using an account created by the librarian.
+
+As a regular user, you can:
+- Browse the available books.
+- View your current and past book borrowings.
+- Check the status of your borrowed books.
+- Add reviews and ratings to books.
+- Add books to your personal wish list.
+- Manage your personal library activity.
+
+### 3. Typical User Workflow
+
+**Librarian workflow:**
+1. Log in using the librarian account.
+2. Create a reader account.
+3. Add or manage books in the collection.
+4. Process book borrowing requests.
+5. Monitor book availability.
+
+**Reader workflow:**
+1. Log in using your reader account.
+2. Browse the book collection.
+3. Explore available books.
+4. Borrow books through the librarian.
+5. View your borrowing history and current loans.
+6. Write reviews and rate books.
+7. Add interesting books to your wish list.
